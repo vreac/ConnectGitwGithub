@@ -1,2 +1,9 @@
 # ConnectGitwGithub
 Simply trying to connect a Git Inst with a Repository on GitHub
+
+##############################
+These lines were added after the first pull on the Chromebook
+Doing another pull should show these lines now in the file on the Chromebook as well!
+
+CU
+
