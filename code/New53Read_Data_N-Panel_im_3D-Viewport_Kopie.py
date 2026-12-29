@@ -1,6 +1,10 @@
 # I use this file to play around with changes 
 # and to see differences between Github and my local Git
 
+# These lines were added after the changes above
+# I can write as much code here as I like
+# no matter how bogus this seems
+
 import bpy
 import importlib.util
 import sys
