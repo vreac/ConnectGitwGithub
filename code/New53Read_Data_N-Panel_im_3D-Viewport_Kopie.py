@@ -1,3 +1,6 @@
+# I use this file to play around with changes 
+# and to see differences between Github and my local Git
+
 import bpy
 import importlib.util
 import sys
