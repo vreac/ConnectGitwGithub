@@ -7,3 +7,9 @@ Doing another pull should show these lines now in the file on the Chromebook as 
 
 CU
 
+##############################
+
+This lines were created after Git was installed on MAX
+
+CU
+
